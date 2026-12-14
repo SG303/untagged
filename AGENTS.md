@@ -19,8 +19,13 @@ personal data; English for everything in the repo; talk to me in German.
 ## Release
 
 No releases. Cloudflare Workers Builds deploys every push to `master`; a
-nightly workflow pings the deploy hook so future-dated posts appear on their
-day. Pull requests get Cloudflare preview URLs.
+nightly workflow (`.github/workflows/scheduled-rebuild.yml`, 00:17 UTC) pings
+the deploy hook so future-dated posts appear on their day. Pull requests get
+Cloudflare preview URLs.
+
+A monthly workflow (`.github/workflows/link-check.yml`, 1st of the month,
+02:30 UTC) checks all links in the Markdown files with lychee and opens an
+issue listing broken ones.
 
 ## Conventions
 

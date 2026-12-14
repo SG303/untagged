@@ -81,6 +81,13 @@ with security headers in `public/_headers` and redirects in `public/_redirects`)
 The build output in `dist/` is plain static HTML/CSS/JS and can also be hosted
 elsewhere (adapt headers and redirects to the target host).
 
+## Automation
+
+- `scheduled-rebuild.yml` runs nightly (00:17 UTC) and triggers a Cloudflare
+  rebuild, so future-dated posts appear on their day.
+- `link-check.yml` runs monthly (1st, 02:30 UTC), checks all links in the
+  Markdown files with lychee and opens an issue if any are broken.
+
 ## Status
 
 Personal project, built with AI coding agents under my supervision. There is
