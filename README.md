@@ -1,11 +1,28 @@
-<img src="assets/icon.svg" width="64" height="64" alt="">
+<p align="center"><img src="assets/icon.svg" alt="Untagged logo" width="160"></p>
+<h1 align="center">Untagged</h1>
+<p align="center"><b>A minimal, content-first personal blog built with Astro</b></p>
 
-# Untagged
-
-A minimal, content-first personal blog built with [Astro](https://astro.build).
+![Blog start page (demo posts)](assets/screenshot.png)
 
 > [!NOTE]
 > Personal project, built with AI coding agents under my supervision. Review the code carefully before you use it.
+
+## Table of Contents
+
+- [Overview](#overview)
+- [Getting started](#getting-started)
+- [Writing a post](#writing-a-post)
+- [Images in posts](#images-in-posts)
+- [Make it yours](#make-it-yours)
+- [Structure](#structure)
+- [Deploying](#deploying)
+- [Automation](#automation)
+- [Status](#status)
+- [License](#license)
+
+## Overview
+
+Built with [Astro](https://astro.build).
 
 - **Blog-focused**: Markdown posts, clean reading experience, RSS feed
 - **Minimal JavaScript**: only the dark/light theme toggle and Astro hover prefetch (works completely without JS)
