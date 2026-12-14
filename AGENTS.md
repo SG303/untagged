@@ -38,6 +38,8 @@ issue listing broken ones.
 - Keep JavaScript minimal (theme toggle and Astro hover prefetch); the site
   works without it.
 - `docs/backlog.md` holds open ideas.
+- `package.json` pins `css-what` to `^8.1.0` via `overrides` (Dependabot alerts);
+  remove it once svgo/astro use css-select 7.
 - UI work: use the frontend-design skill (vendored in `.claude/skills/`).
 - License: MIT for everything, code and posts (`LICENSE`). The vendored
   frontend-design skill keeps its own license file.
